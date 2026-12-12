@@ -21,7 +21,7 @@
   <tr>
     <td>
       <h3>💧 <a href="https://resto-kit.com">RestoKit</a></h3>
-      Kit 1.1.7. A restoration kit for water, mold, and crawlspace work, from tech to lead, PM, and estimator. Aligned with IICRC S500 and S520 principles: five phases from survey to closeout, with Hold available from any phase. A structured kit an agent can load and work from. The public site includes a tools showcase on synthetic data.<br><br>
+      A three-part restoration collection anchored by <code>restokit_mitigation</code> (Kit 1.1.11, the open base kit for water, mold, and crawlspace work, from tech to lead, PM, and estimator), alongside <code>restokit_restoration</code> and <code>restokit_audit</code>. Aligned with IICRC S500 and S520 principles: five phases from survey to closeout, with Hold available from any phase. A structured kit an agent can load and work from. The public site includes a tools showcase on synthetic data.<br><br>
       <sub>⚙️ <b>Runs on:</b> commercial models, loaded into the Grok app or a Grok Bot</sub><br>
       🌐 <a href="https://resto-kit.com">resto-kit.com</a> · 📂 <a href="https://github.com/neuresthetics/resto_kit_public">repo</a>
     </td>
