@@ -1,7 +1,7 @@
 <h1 align="center">Neuresthetics</h1>
 
 <p align="center">
-  <b>Jason Burns</b> · <b>Neuresthetics LLC</b> · <a href="https://neuresthetic.net">neuresthetic.net</a>
+  <b>Jason Burns</b> · <b>Neuresthetics LLC</b> · <a href="https://neuresthetics.github.io">neuresthetics.github.io</a>
 </p>
 
 <p align="center">
