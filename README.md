@@ -12,6 +12,37 @@
 
 > **Neuresthetics** is kinesthetics for brains: spelled with "eu," never "neuroesthetics." Plural, it is the practice of shaping how a mind is organized, on purpose. Singular, a **neuresthetic** is a result of that practice.
 
+## Research
+
+The study and the book are published at <a href="https://neuresthetic.net">neuresthetic.net</a>.
+
+<table>
+  <tr>
+    <td><a href="https://neuresthetic.net/study"><img src="img/study-faces-by-chart.jpg" width="100%" alt="Faces ordered by position on the people chart (top-right first), as of 26 Oct 2026 / research commit 15afac2, not a ranking of genius"></a></td>
+  </tr>
+  <tr>
+    <td>
+      <b>🔬 <a href="https://neuresthetic.net/study">Neuresthetics Genius Study</a></b><br>
+      Sourced person and belief-system records of remembered genius, with a labeled belief model kept separate. v8 is in progress. Drafts with early coded results; not final findings.<br>
+      <sub>⚙️ <b>Runs on:</b> Grok · one Grok Bot drafts person records from web search and the cited pages; blind audit runs check them (unreviewed drafts)</sub><br>
+      <sub>🌐 <a href="https://neuresthetic.net/study">page</a> · 📂 <a href="https://github.com/neuresthetics/neuresthetics_genius_study">repo</a> · 🖼️ <a href="img/study-faces-credits.md">portrait credits</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td><a href="https://neuresthetic.net/book"><img src="img/short-book-lattice.jpg" width="100%" alt="Freedom of Necessity — dual render, core v3, starting from I exist"></a></td>
+  </tr>
+  <tr>
+    <td>
+      <b>📖 <a href="https://neuresthetic.net/book">Freedom of Necessity</a></b><br>
+      A geometric work in the manner of Spinoza: definitions, axioms, and propositions in one chain from the root axiom A1, "I exist." The live draft is core v3, with dual verse tracks (poetic and technical) sharing V001–V249.<br>
+      <sub>⚙️ <b>Runs on:</b> Grok · core v3 dual-track draft</sub><br>
+      <sub>🌐 <a href="https://neuresthetic.net/book">page</a> · 📂 <a href="https://github.com/neuresthetics/freedom_of_necessity">repo</a> · 📜 <a href="https://github.com/neuresthetics/freedom_of_necessity/blob/main/PREFACE.md">preface</a> · 🖼️ <a href="img/book-credits.md">image credit</a></sub>
+    </td>
+  </tr>
+</table>
+
+<br>
+
 ## Products
 
 <table>
@@ -62,31 +93,18 @@
 
 <br>
 
-## Research
-
-The study and the book are published at <a href="https://neuresthetic.net">neuresthetic.net</a>.
+## Art
 
 <table>
   <tr>
-    <td><a href="https://neuresthetic.net/study"><img src="img/study-faces-by-chart.jpg" width="100%" alt="Faces ordered by position on the people chart (top-right first), as of 26 Oct 2026 / research commit 15afac2, not a ranking of genius"></a></td>
+    <td><a href="https://neuresthetics.github.io/art-showcase/"><img src="img/wide-art-showcase.jpg" width="100%" alt="Art Showcase: a glowing lambda symbol, cosmic structures, an Art Nouveau portrait, and cyberpunk scenes"></a></td>
   </tr>
   <tr>
     <td>
-      <b>🔬 <a href="https://neuresthetic.net/study">Neuresthetics Genius Study</a></b><br>
-      Sourced person and belief-system records of remembered genius, with a labeled belief model kept separate. v8 is in progress. Drafts with early coded results; not final findings.<br>
-      <sub>⚙️ <b>Runs on:</b> Grok · one Grok Bot drafts person records from web search and the cited pages; blind audit runs check them (unreviewed drafts)</sub><br>
-      <sub>🌐 <a href="https://neuresthetic.net/study">page</a> · 📂 <a href="https://github.com/neuresthetics/neuresthetics_genius_study">repo</a> · 🖼️ <a href="img/study-faces-credits.md">portrait credits</a></sub>
-    </td>
-  </tr>
-  <tr>
-    <td><a href="https://neuresthetic.net/book"><img src="img/short-book-lattice.jpg" width="100%" alt="Freedom of Necessity — dual render, core v3, starting from I exist"></a></td>
-  </tr>
-  <tr>
-    <td>
-      <b>📖 <a href="https://neuresthetic.net/book">Freedom of Necessity</a></b><br>
-      A geometric work in the manner of Spinoza: definitions, axioms, and propositions in one chain from the root axiom A1, "I exist." The live draft is core v3, with dual verse tracks (poetic and technical) sharing V001–V249.<br>
-      <sub>⚙️ <b>Runs on:</b> Grok · core v3 dual-track draft</sub><br>
-      <sub>🌐 <a href="https://neuresthetic.net/book">page</a> · 📂 <a href="https://github.com/neuresthetics/freedom_of_necessity">repo</a> · 📜 <a href="https://github.com/neuresthetics/freedom_of_necessity/blob/main/PREFACE.md">preface</a> · 🖼️ <a href="img/book-credits.md">image credit</a></sub>
+      <b>🎨 <a href="https://neuresthetics.github.io/art-showcase/">Art Showcase</a></b><br>
+      A collection of 181 artworks in nine theme sections, centered on Art Nouveau cyberpunk: flowing ornamental lines, cyborgs, contemplative figures and glowing minds.<br>
+      <sub>🎨 <b>Artists:</b> Jason Burns (neuresthetics) and Grok</sub><br>
+      <sub>🌐 <a href="https://neuresthetics.github.io/art-showcase/">page</a> · 📂 <a href="https://github.com/neuresthetics/art-showcase">repo</a></sub>
     </td>
   </tr>
 </table>
