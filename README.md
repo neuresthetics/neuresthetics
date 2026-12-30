@@ -97,13 +97,13 @@ The study and the book are published at <a href="https://neuresthetic.net">neure
 
 <table>
   <tr>
-    <td><a href="https://neuresthetics.github.io/art-showcase/"><img src="img/wide-art-showcase.jpg" width="100%" alt="Art Showcase: a glowing lambda symbol, cosmic structures, an Art Nouveau portrait, and cyberpunk scenes"></a></td>
+    <td><a href="https://neuresthetics.github.io/art-showcase/"><img src="img/wide-art-showcase.jpg" width="100%" alt="Art Showcase: a cyborg with a glowing brain, a dark temple, a floral corridor with a lambda symbol, a cyborg in a city street, and a purple cosmic spire"></a></td>
   </tr>
   <tr>
     <td>
       <b>🎨 <a href="https://neuresthetics.github.io/art-showcase/">Art Showcase</a></b><br>
       A collection of 181 artworks in nine theme sections, centered on Art Nouveau cyberpunk: flowing ornamental lines, cyborgs, contemplative figures and glowing minds.<br>
-      <sub>🎨 <b>Artists:</b> Jason Burns (neuresthetics) and Grok</sub><br>
+      <sub>🎨 <b>Artists:</b> neuresthetics and Grok</sub><br>
       <sub>🌐 <a href="https://neuresthetics.github.io/art-showcase/">page</a> · 📂 <a href="https://github.com/neuresthetics/art-showcase">repo</a></sub>
     </td>
   </tr>
